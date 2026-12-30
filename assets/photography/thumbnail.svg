@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+<rect width="1600" height="1000" fill="#191817"/>
+<path d="M0 0L1600 1000M1600 0L0 1000" stroke="#34312f" stroke-width="2"/>
+<text x="800" y="485" text-anchor="middle" fill="#a6a29e" font-family="Arial,sans-serif" font-size="34">ADD YOUR IMAGE</text>
+<text x="800" y="535" text-anchor="middle" fill="#e66d4d" font-family="Arial,sans-serif" font-size="20">Replace this file path with your artwork</text>
+</svg>
